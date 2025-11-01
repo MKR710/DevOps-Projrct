@@ -1,0 +1,6 @@
+services:
+  flask_service:
+    build: .
+    container_name: flask_microservice
+    ports:
+      - "5000:5000"
